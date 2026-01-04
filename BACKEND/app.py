@@ -1,6 +1,6 @@
 import os
 from flask import Flask, request, render_template, redirect, url_for
-import psycopg2
+import psycopg
 from flask import session, flash
 from werkzeug.security import generate_password_hash, check_password_hash
 from datetime import date
@@ -246,11 +246,11 @@ def internship():
 
 try:
     conn = psycopg.connect(
-        host="localhost",
-        database="client_login_and_access",
-        user="postgres",
-        password="Mansha@18",
-        port="5432"
+    host="localhost",
+    dbname="client_login_and_access",
+    user="postgres",
+    password="Mansha@18",
+    port="5432"
     )
     print(" Database connected successfully")
 except Exception as e:
