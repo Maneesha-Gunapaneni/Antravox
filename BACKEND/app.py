@@ -245,7 +245,7 @@ def internship():
 # ================= DATABASE CONNECTION =================
 
 try:
-    conn = psycopg2.connect(
+    conn = psycopg.connect(
         host="localhost",
         database="client_login_and_access",
         user="postgres",
